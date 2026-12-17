@@ -40,3 +40,5 @@ each shape scanned over its bounding box, then box-downsamples to
 `node:zlib`), written to `MAKEFUN_OUTPUT_DIR` or `/output` as
 `entry.png`. Everything is deterministic: fixed coordinates and colours,
 no randomness, no clock, so every run produces the identical image.
+
+Validation: two runs from a foreign working directory produced byte-identical 1024x1024 PNG output (62,631 bytes).
